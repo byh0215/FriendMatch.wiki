@@ -1,5 +1,7 @@
 Welcome to the FriendMatch wiki!
-# 注意：不要操作master仓库，请使用自己项目的branch  
+# 注意：  
+1.不要操作master仓库，请使用自己项目的branch     
+2.请不要提交src，pom，readme以外的文件~github项目只存源码，不需要环境等等
 
 # 项目要求：本期项目使用大棒开发法（就是瞎开发随便写）！！但是，重要的是要遵守各自的编程规范。在各自项目中用到的新名词必须在wiki--Noun interpretation中 用变量名----->汉语意思的方式说明，切记切记~如果个人项目要使用新变量名，字段，表名时，也要查询wiki看看有没有重复的，另外，每个人用到的技术栈，必须在wiki中简单讲解本框架，工具类如何使用，编辑，导入等。例如用到了SpringMVC....每次开工前切记update，手工记得commit但是必须要写清楚message.项目名是jdte-friendmatch-XXXX。   
 
